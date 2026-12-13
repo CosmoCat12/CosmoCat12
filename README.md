@@ -16,9 +16,9 @@ I'm a playful developer who loves to learn and create things! Whether it's build
 ## 🚀 My Projects
 Check out some of the fun projects I've worked on:
 
-- [Project 1](https://github.com/CosmoCat12/joli_project) 🖥️
-- [Project 2](https://github.com/CosmoCat12/snake-game) 🎮
-- [Project 3](https://github.com/CosmoCat12/social-media) 📦
+- [Joli Project](https://github.com/CosmoCat12/joli_project) 🖥️
+- [Snake-Game](https://github.com/CosmoCat12/snake-game) 🎮
+- [Social-media](https://github.com/CosmoCat12/social-media) 📦
 
 ## 📚 Currently Learning
 I'm constantly improving my skills, especially in:
