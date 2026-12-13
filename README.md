@@ -1,4 +1,4 @@
-Hello, I'm Cosmo! 
+Hello, I'm Azamat! 
 Welcome to my GitHub profile! I'm just a silly cat who loves coding and sharing my knowledge.
 
 ## 🧑‍💻 Skills
