@@ -1,4 +1,4 @@
-<img width="1560" height="1641" alt="image" src="https://github.com/user-attachments/assets/7e29ea40-074a-4580-b3f4-ce1d89749e2c" /># Hello, I'm Cosmo! 
+Hello, I'm Cosmo! 
 Welcome to my GitHub profile! I'm just a silly cat who loves coding and sharing my knowledge.
 
 ## 🧑‍💻 Skills
