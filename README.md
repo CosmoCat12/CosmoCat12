@@ -1,5 +1,5 @@
 Hello, I'm Azamat! 
-Welcome to my GitHub profile! I'm just a silly cat who loves coding and sharing my knowledge.
+Welcome to my GitHub profile!
 
 ## 🧑‍💻 Skills
 I'm proficient in the following languages and tools:
