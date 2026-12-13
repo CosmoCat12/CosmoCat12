@@ -1,4 +1,4 @@
-# Hello, I'm Cosmo! 
+<img width="1560" height="1641" alt="image" src="https://github.com/user-attachments/assets/7e29ea40-074a-4580-b3f4-ce1d89749e2c" /># Hello, I'm Cosmo! 
 Welcome to my GitHub profile! I'm just a silly cat who loves coding and sharing my knowledge.
 
 ## 🧑‍💻 Skills
@@ -30,3 +30,4 @@ I'm constantly improving my skills, especially in:
 Feel free to reach out if you'd like to collaborate or chat about tech!
 
 - ✉️ [Email](tulyaganov.azamat@gmail.com)
+- ➤ [Telegram](https://t.me/CosmoCat120)
