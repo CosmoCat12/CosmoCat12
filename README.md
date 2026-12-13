@@ -11,10 +11,10 @@ I'm proficient in the following languages and tools:
 - 🐍 **Python**
 
 ## 🎨 About Me
-I'm a playful developer who loves to learn and create things! Whether it's building a fun little project or learning new tricks, I'm always experimenting. I enjoy tinkering with various technologies and contributing to open-source projects.
+I'm a developer who loves to learn and create things! Whether it's building a fun little project or learning new tricks, I'm always experimenting. I enjoy tinkering with various technologies and contributing to open-source projects.
 
 ## 🚀 My Projects
-Check out some of the fun projects I've worked on:
+Check out some of the projects I've worked on:
 
 - [Joli Project](https://github.com/CosmoCat12/joli_project) 🖥️
 - [Snake-Game](https://github.com/CosmoCat12/snake-game) 🎮
